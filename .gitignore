@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pkl
+*.joblib
+MODELS/
+data/
+.ipynb_checkpoints/
+WORKFLOW.txt
+.env

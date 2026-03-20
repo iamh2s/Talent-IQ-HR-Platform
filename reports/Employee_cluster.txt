@@ -1,0 +1,193 @@
+Employee Clustering Report
+Objective
+
+The objective of this clustering analysis is to segment employees into meaningful groups based on demographic, salary, experience, job role, and satisfaction attributes.
+This helps HR teams understand workforce structure and make strategic decisions.
+
+The clustering was performed using:
+
+StandardScaler
+
+PCA (Dimensionality Reduction)
+
+K-Means Clustering (3 clusters)
+
+Cluster Overview
+Cluster	Employee Type
+Cluster 0	Early Career Employees
+Cluster 2	Mid-Level Employees
+Cluster 1	Senior / Leadership Employees
+Cluster 0 – Early Career Employees
+Average Characteristics
+Feature	Value
+Age	33
+JobLevel	1.46
+MonthlyIncome	4083
+Education	2.8
+Job Role Pattern
+
+High proportion of:
+
+Laboratory Technician
+
+Research Scientist
+
+Junior roles
+
+Manager roles are very low (0.005).
+
+Interpretation
+
+This cluster represents young employees who are at the beginning of their careers.
+
+Key Characteristics
+
+Low job level
+
+Low salary
+
+Entry-level roles
+
+Limited leadership responsibility
+
+Technical individual contributors
+
+HR Insights
+
+HR should focus on:
+
+Training programs
+
+Career development
+
+Skill enhancement
+
+Retention strategies
+
+Cluster 2 – Mid-Level Employees
+Average Characteristics
+Feature	Value
+Age	39
+JobLevel	2.44
+MonthlyIncome	7811
+Job Role Pattern
+
+Common roles include:
+
+Sales Executive
+
+Research Scientist
+
+Manufacturing Director
+
+Interpretation
+
+These employees represent experienced professionals who are in the middle stage of their careers.
+
+Key Characteristics
+
+Moderate experience
+
+Medium salary
+
+Senior specialists
+
+Stable employees
+
+HR Insights
+
+Organizations should focus on:
+
+Career progression
+
+Leadership preparation
+
+Skill specialization
+
+Cluster 1 – Senior / Leadership Employees
+Average Characteristics
+Feature	Value
+Age	45
+JobLevel	3.76
+MonthlyIncome	14051
+Job Role Pattern
+
+High percentage of:
+
+Managers
+
+Research Directors
+
+Senior leadership roles
+
+Manager representation:
+
+37% of employees
+
+Interpretation
+
+This cluster represents senior employees with leadership responsibilities.
+
+Key Characteristics
+
+High experience
+
+Highest salary
+
+Leadership roles
+
+Strategic decision-making
+
+HR Insights
+
+HR should focus on:
+
+Leadership development
+
+Strategic workforce planning
+
+Succession planning
+
+Feature Importance Observations
+
+The clustering shows strong separation based on:
+
+1️.Salary
+
+Higher salary strongly correlates with senior leadership clusters.
+
+2.Age
+
+Age distribution increases from early career to leadership roles.
+
+3.Job Role
+
+Managerial roles dominate the senior cluster.
+
+Business Insights
+Workforce Structure
+
+The organization consists of three main employee groups:
+
+Early Career Workforce
+
+Experienced Professionals
+
+Leadership Team
+
+HR Strategy Implications
+Cluster	HR Strategy
+Early Career	Training and mentorship
+Mid-Level	Leadership development
+Senior	Strategic planning and retention
+Conclusion
+
+The clustering analysis successfully identified three meaningful employee segments:
+
+Early Career Employees
+
+Mid-Level Professionals
+
+Senior Leadership Employees
+
+These clusters reflect the natural hierarchy within an organization, helping HR teams understand employee distribution and design targeted workforce strategies.

@@ -1,0 +1,40 @@
+
+EXPLORATORY DATA ANALYSIS - SUMMARY REPORT
+1. DATASET OVERVIEW
+   - Total Employees: 1,470
+   - Total Features: 35
+   - Time Period: Employee data snapshot
+
+2. ATTRITION INSIGHTS
+   - Overall Attrition Rate: 16.12%
+   - Employees Left: 237
+   - Employees Stayed: 1233
+
+3. DEMOGRAPHICS
+   - Average Age: 36.9 years
+   - Age Range: 18 - 60 years
+   - Gender Split: {'Male': 882, 'Female': 588}
+
+4. SALARY INSIGHTS
+   - Average Monthly Income: $6,502.93
+   - Salary Range: $1,009 - $19,999
+   - Avg Salary (Stayed): $6,832.74
+   - Avg Salary (Left): $4,787.09
+
+5. DEPARTMENT BREAKDOWN
+Department
+Research & Development    961
+Sales                     446
+Human Resources            63
+Name: count, dtype: int64
+
+6. TOP ATTRITION RISK FACTORS
+   - Overtime: 30.53% vs 10.44%
+   - Low Job Satisfaction (1-2): Higher attrition
+   - Low Work-Life Balance (1-2): Higher attrition
+
+7. TENURE INSIGHTS
+   - Average Years at Company: 7.0 years
+   - Avg Tenure (Stayed): 7.4 years
+   - Avg Tenure (Left): 5.1 years
+
